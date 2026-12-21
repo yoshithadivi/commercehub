@@ -1,3 +1,4 @@
+import "./index.css";
 
 import StoreHeader from "./components/layout/StoreHeader";
 import StoreFooter from "./components/layout/StoreFooter";

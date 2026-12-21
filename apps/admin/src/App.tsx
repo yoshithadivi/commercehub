@@ -1,3 +1,6 @@
+
+import "./index.css";
+
 import { Button } from "@commercehub/ui";
 
 function App() {
