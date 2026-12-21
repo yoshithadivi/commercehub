@@ -1,0 +1,10 @@
+{
+  "latestErrorEvent": {
+    "code": "TYPE-001",
+    "message": "Failed to generate type declaration. Execute the below cmd to reproduce and fix the error. #TYPE-001\nargs: {\"cmd\":\"\\\"C:\\\\\\\\Program Files\\\\\\\\nodejs\\\\\\\\node.exe\\\" C:\\\\Yoshitha\\\\commercehub\\\\node_modules\\\\.pnpm\\\\typescript@6.0.3\\\\node_modules\\\\typescript\\\\bin\\\\tsc --project C:\\\\Yoshitha\\\\commercehub\\\\apps\\\\admin\\\\node_modules\\\\.federation\\\\tsconfig.a15276f17044cc8eab41a9f802cce104.json\"}\nView the docs to see how to solve: https://module-federation.io/guide/troubleshooting/type#type-001",
+    "args": {
+      "cmd": "\"C:\\\\Program Files\\\\nodejs\\\\node.exe\" C:\\Yoshitha\\commercehub\\node_modules\\.pnpm\\typescript@6.0.3\\node_modules\\typescript\\bin\\tsc --project C:\\Yoshitha\\commercehub\\apps\\admin\\node_modules\\.federation\\tsconfig.a15276f17044cc8eab41a9f802cce104.json"
+    },
+    "timestamp": 1797858251783
+  }
+}
